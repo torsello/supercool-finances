@@ -177,7 +177,7 @@ services:
   # Prometheus scrapes METRICS_PORT of both replicas inside this network and publishes no port, so
   # METRICS_PORT stays internal (DEP-R43, SEC-R43); its data lives in the container for 1 day.
   prometheus:
-    image: prom/prometheus:v3.15.0@sha256:efd719c99d83b060d9daefdcf00360461adf279f45ef5391f8d111892118753e
+    image: prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
     profiles: [observability]
     command:
       - --config.file=/etc/prometheus/prometheus.yml
